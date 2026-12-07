@@ -1,0 +1,21 @@
+name: run-from-clone
+# The README's "How to run it" steps from a fresh checkout (python -m venv stands in for the py launcher on Windows).
+on:
+  push:
+    paths: [README.md, kit_setup/requirements.txt, .github/workflows/run-from-clone.yml]
+  workflow_dispatch:
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: README steps
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .\.venv\Scripts\Activate.ps1
+          python -m pip install -r kit_setup/requirements.txt
+          python -m compileall -q .

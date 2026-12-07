@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+.env
+scorecard_settings.toml
+msal_cache.bin
+logs/
+frames/
+*.csv
+*.xlsx
+*.pptx
+*.pdf
