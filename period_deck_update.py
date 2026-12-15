@@ -675,7 +675,7 @@ def regroup_note(slide, text: str) -> None:
     Headlines' note: Mulish, A9B4C2), once: later periods' decks roll it forward with the slide."""
     if any(s.name == REGROUP_NOTE_NAME for s in slide.shapes):
         return
-    box = slide.shapes.add_textbox(3050000, 960000, 3600000, 300000)   # right of "BRANDD RetailerD", on the title's line
+    box = slide.shapes.add_textbox(3050000, 960000, 3600000, 300000)   # right of the slide's title, on its line
     box.name = REGROUP_NOTE_NAME
     frame = box.text_frame
     frame.word_wrap = False

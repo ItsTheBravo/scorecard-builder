@@ -1,6 +1,6 @@
 """Save Eposfeed weekly order quantities (2025 and 2026) for the Eposfeed slide of the weekly Impulse deck.
 
-Source: the 'Eposfeed Report' Power BI dataset (SharePoint list on biteam2; refreshed 06:00 Monday to Friday). Eposfeed
+Source: the weekly order-quantity dataset in the Power BI service (refreshed 06:00 Monday to Friday). Eposfeed
 numbers its weeks from the first Monday of January, so its week label runs one behind the deck's ISO week (Eposfeed W40
 = week commencing 5 Oct 2026 = deck W41); the slide keeps Eposfeed's own labels, as it always has.
 

@@ -5,7 +5,7 @@
   2. RetailerD: All RetailerD (RetailerD, which is Bannerj, Bannerg, Bannerm, Bannerk, BANNERQ and Bannero, with Fresh), then Bannerj on its own (Bannerj alone,
      not Bannerg: 9 November 2026). RetailerD excl. Bannerj was dropped ("an ALL of RetailerD, then a bannerj breakout separate, not RetailerD - Bannerj").
 
-The master is period_deck_update.impulse(): P10's total layout rolled forward, its RetailerD headline and BRANDD RetailerD on Bannerj,
+The master is period_deck_update.impulse(): P10's total layout rolled forward, its RetailerD headline and the matching slide on Bannerj,
 Bannerm, Bannerk, Bannerg, BANNERQ and Bannero ("Bannero is RetailerD", ; from 30 October to 12 November 2026
 they left Bannero out, and P11's master was published that way). Bannerl, Independents, Bannerh, bannere and any other store
 outside the two decks are in the master's Impulse totals only (logged). The sections filter on the badge, as the master's

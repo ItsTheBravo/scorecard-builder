@@ -18,7 +18,7 @@ Figures:
     agreed on visits / installs (decks/placements_weekly.json, from fetch_placements.py), with eight chosen FSDU photos;
     the coolers' total is a year-to-date count of new coolers, and a note on the slide says so (COOLERS_NOTE);
     `placements <deck> <out>` re-applies the activations and photos to a deck already built;
-  * Eposfeed: weekly order quantities, 2026 against 2025, from the Eposfeed Report dataset (decks/fetch_eposfeed.py);
+  * Eposfeed: weekly order quantities, 2026 against 2025, from the Order Quantity Report dataset (decks/fetch_eposfeed.py);
   * Year on year on the product charts: available (SHOW_YOY) but switched off; the product owner didn't want it (12 Oct 2026).
 The week (the dashboard's reporting week, or SCORECARD_WEEK), the activation campaign, the Space note and any
 restatement come from scorecard_config.py and scorecard_settings.toml (30 October 2026); nothing is typed in here.

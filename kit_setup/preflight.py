@@ -42,12 +42,12 @@ DATASETS = {
     "00000000-0000-0000-0000-000000000000": "ROI Cooler Audit",
     "00000000-0000-0000-0000-000000000000": "Client ROI Activations PFS",
     "00000000-0000-0000-0000-000000000000": "Client WHS EPOS",
-    "00000000-0000-0000-0000-000000000000": "Eposfeed Report",
+    "00000000-0000-0000-0000-000000000000": "Order Quantity Report",
     "00000000-0000-0000-0000-000000000000": "Client ROI Activations",
     "00000000-0000-0000-0000-000000000000": "Client ROI Availability",
     "00000000-0000-0000-0000-000000000000": "Client_brandd_OffLicence",
 }
-DATAFLOW = "Vendor_DFL_ROI_Distribution"
+DATAFLOW = "Example_Distribution_Dataflow"   # placeholder: set to your own dataflow's name
 TASKS = ("Client ROI morning pull", "Client scorecards build")
 PINNED, ONLINE_ONLY = 0x00080000, 0x00400000   # Windows file attributes: OneDrive "always keep" / not downloaded
 PBI = "https://api.powerbi.com/v1.0/myorg"
