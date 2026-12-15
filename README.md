@@ -36,8 +36,8 @@ updating and the hand-built decks went out late.
 
 ## Result
 
-- In production since October 2026 for the client's weekly scorecards: 6 automated weekly cycles to date plus a first
-  automated period pack. One week was made by hand during a data outage.
+- In production since October 2026 for the client's weekly scorecards: 8 weekly cycles built by the pipeline to
+  mid-December 2026 (6 to the end of November, then W49 and W50), plus automated period packs.
 - Hands-on time fell from about 16 hours a week (timed) to about a minute of review. Machine time (about 23 to 33
   minutes, unattended) and development time are not counted.
 - Every Monday the build checks 80 of 80 distribution figures in each of the two decks against the dashboard; both
